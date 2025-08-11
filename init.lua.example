@@ -1,0 +1,7 @@
+-- Hammerspoon 配置文件示例
+-- 将此文件复制到 ~/.hammerspoon/init.lua
+
+-- 加载加密货币价格监控模块
+require("crypto-price")
+
+hs.alert.show("Hammerspoon 配置已加载")
